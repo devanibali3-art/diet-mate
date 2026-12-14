@@ -1,0 +1,6 @@
+{
+  "name": "Diet Mate – Adaptive Meal Planner",
+  "description": "Personalized weekly meal planner that adapts to your progress, feedback, and dietary preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
